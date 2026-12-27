@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Ялинка короля Данила</title>
+<meta name="claude:search" content="Новорічна навчальна гра з історії України: Королівство Руське (Галицько-Волинська держава) і монгольська навала. Гравець проходить шість мініігор (хронологія, постаті, карта, правда чи міф, пари, перегони з баскаком) і засвічує іграшки на ялинці. Після проходження всіх ігор звучить «Щедрик». Вікторина для підготовки до НМТ, зимова сцена з малиновим небом і снігом.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600;700&family=Yeseva+One&display=swap">
+<style>
+/* Малинове зимове небо, білий сніг, золото як єдиний акцент. Одна палітра для обох тем. */
+:root{color-scheme:light;--sky:#8c1537;--deep:#5d0b24;--snow:#fff7f3;--ink:#3b0a1a;--gold:#ffc93c;--pine:#0f5a43;--soft:#f6dcd6;--bad:#b3122f}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--sky);color:var(--snow);font:16px/1.5 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Yeseva One",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+button{font:inherit;color:inherit;border:0;cursor:pointer;min-height:44px;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+[hidden]{display:none!important}
+.btn{background:var(--gold);color:var(--ink);font-weight:700;border-radius:14px;padding:11px 20px;box-shadow:0 4px 0 #c98d0b}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #c98d0b}
+.btn.alt{background:#fff;box-shadow:0 4px 0 #d9b3ab}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+#flakes{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+#flakes i{position:absolute;top:-12px;border-radius:50%;background:#fff;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(40px,105vh)}}
+main{position:relative;z-index:1;max-width:560px;margin:auto;padding:16px 16px 40px;min-height:100%}
+#home{display:flex;flex-direction:column;gap:8px}
+.top{display:flex;justify-content:space-between;gap:12px;align-items:start}
+.top h1{font-size:clamp(32px,9vw,46px)}
+#snd{flex:none;background:var(--deep);border-radius:12px;padding:6px 12px;font-size:14px}
+#tree{position:relative;width:100%;aspect-ratio:400/500}
+#tree>svg{width:100%;height:100%;display:block;overflow:visible}
+.toy{position:absolute;transform:translate(-50%,-31px);background:none;padding:0;display:grid;justify-items:center;gap:3px;width:128px}
+.toy b{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 32% 28%,#e9b6b9,#a83a55 60%,#7c1b36);box-shadow:0 5px 0 #0004;position:relative}
+.toy b::before{content:"";position:absolute;top:-7px;width:16px;height:9px;border-radius:4px 4px 0 0;background:#d8a520}
+.toy.on b{background:radial-gradient(circle at 32% 28%,#fff6cf,#ffc93c 55%,#dc8d0c);color:var(--ink);box-shadow:0 0 0 7px #ffc93c44,0 0 0 15px #ffc93c22}
+.toy svg{width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.toy span{background:var(--snow);color:var(--ink);font-size:13px;font-weight:700;line-height:1.2;border-radius:9px;padding:4px 8px}
+.toy small{font-size:13px;color:#a56a00;display:block;line-height:1.1}
+.toy:not(.on):hover b{filter:brightness(1.12)}
+#sum .btn{flex:none}
+#sum{background:var(--deep);color:var(--snow);border-radius:18px;padding:14px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between}
+</style>
+
+<svg id="bg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d0d2b"/><stop offset=".75" stop-color="#d9505a"/></linearGradient></defs>
+<rect width="800" height="1000" fill="url(#s)"/>
+<path d="M0 700q150-90 300-30t300-40 200 20v350H0z" fill="#b83a50"/>
+<g fill="#7a1433"><path d="M520 760V640h28v-22h92v22h28v120z"/><path d="M566 618v-34h56v34z"/><path d="M560 586c0-34 22-36 34-60 12 24 34 26 34 60z"/><path d="M592 526v-26h-8v-5h8v-9h4v9h8v5h-8v26z"/><g class="chap"><path d="M130 770V680h100v90z"/><path d="M155 680v-24h50v24z"/><path d="M150 658c0-26 18-28 30-46 12 18 30 20 30 46z"/><path d="M178 612v-24h4v24z"/></g></g>
+<g fill="#ffc93c"><path d="M540 690v-24q7-12 14 0v24zM587 690v-24q7-12 14 0v24zM634 690v-24q7-12 14 0v24z"/><path class="chap" d="M173 730v-22q7-12 14 0v22z"/></g>
+<path d="M0 780q200-70 420-20t380-20v260H0z" fill="#f3cfc9"/><path d="M0 850q220-60 430-10t370-10v170H0z" fill="#fff7f3"/>
+</svg>
+<div id="flakes" aria-hidden="true"></div>
+
+<main>
+<section id="home">
+ <div class="top"><h1>Ялинка короля Данила</h1><button id="snd" aria-pressed="true">Звук: так</button></div>
+ <p id="lead">Баскак погасив усі іграшки. Пройди шість ігор про Королівство Руське й засвіти ялинку до Нового року!</p>
+ <div id="tree">
+  <svg viewBox="0 0 400 500" aria-hidden="true">
+   <ellipse cx="200" cy="482" rx="150" ry="15" fill="#d99a9c"/>
+   <path d="M180 440h40v42h-40z" fill="#5b2a1c"/><path d="M203 440h17v42h-17z" fill="#42190f"/>
+   <g fill="#0f5a43"><path d="M200 180Q290 350 392 436q-32 24-64 6-32 24-64 6-32 22-64 2-32 20-64-2-32 18-64-6-32 18-64-6Q110 350 200 180z"/></g>
+   <path d="M200 180Q290 350 392 436q-32 24-64 6-32 24-64 6-32 22-64 2z" fill="#0a4634"/>
+   <path d="M200 90q70 140 150 205-30 22-55 5-30 20-50 3-25 18-45 0-25 18-45 0-25 17-50-3-28 17-55-5Q130 230 200 90z" fill="#177a5a"/>
+   <path d="M200 90q70 140 150 205-30 22-55 5-30 20-50 3-25 18-45 0z" fill="#0f6248"/>
+   <path d="M200 30q45 90 100 135-25 18-50 3-25 18-50 0-25 18-50 0-28 15-50-3Q155 120 200 30z" fill="#23946e"/>
+   <path d="M200 30q45 90 100 135-25 18-50 3-25 18-50 0z" fill="#17795a"/>
+   <g fill="none" stroke="#fff7f3" stroke-width="7" stroke-linecap="round"><path d="M103 163q22 15 44 2M54 294q25 14 48 2M12 436q30 15 56 1M344 294q-22 14-46 3M388 436q-28 15-54 3"/></g>
+   <path id="star" d="M200-8l11 25 27 3-20 18 6 27-24-14-24 14 6-27-20-18 27-3z" fill="#b98a92"/>
+  </svg>
+  <div id="toys"></div>
+ </div>
+ <button class="btn" id="mus" hidden>Увімкнути «Щедрик»</button>
+ <div id="sum"><p id="sumt"></p><button class="btn" id="next">Грати</button></div>
+</section>
+
+<style>
+#play{display:grid;gap:14px;align-content:start}
+.bar{display:flex;align-items:center;gap:12px}
+.bar button{background:var(--deep);border-radius:12px;padding:8px 14px;flex:none}
+.bar h2{font-size:23px;flex:1}
+.bar output{font-weight:700;white-space:nowrap}
+.card{background:var(--snow);color:var(--ink);border-radius:22px;padding:18px;box-shadow:0 7px 0 #0003}
+.ask{font-size:18px;font-weight:600;line-height:1.38}
+.opts{display:grid;gap:10px}
+.opts button{background:#fff;color:var(--ink);border-radius:14px;padding:11px 14px;text-align:left;font-weight:600;line-height:1.3;box-shadow:0 3px 0 #dba9a4}
+.opts button:disabled{cursor:default}
+.ok{background:#c9efd9!important;box-shadow:0 3px 0 #0f7a50!important}
+.no{background:#ffc9cc!important;box-shadow:0 3px 0 var(--bad)!important;animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-7px)}60%{transform:translateX(7px)}}
+.fact{border-top:2px dashed #e2b6ae;margin-top:14px;padding-top:12px}
+.fact b{display:block}
+.gar{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));border-top:4px solid var(--pine);margin-top:4px}
+.gar i{font-style:normal;font-size:13px;font-weight:700;text-align:center}
+.gar i::before{content:"";display:block;width:22px;height:30px;margin:0 auto 4px;border-radius:40% 40% 50% 50%;background:var(--deep)}
+.gar i.lit::before{background:var(--gold);box-shadow:0 0 0 5px #ffc93c44}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.who{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;align-items:center}
+.who svg{width:100%;border-radius:16px;display:block}
+.clues{margin:0;padding:0;list-style:none;display:grid;gap:9px;line-height:1.38}
+.mem{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.mem button{height:116px;border-radius:14px;padding:5px;font-size:13px;font-weight:700;line-height:1.2;background:linear-gradient(90deg,transparent 43%,var(--gold) 43% 57%,transparent 57%),linear-gradient(transparent 43%,var(--gold) 43% 57%,transparent 57%),#b41f43;box-shadow:0 4px 0 #0003;display:grid;place-content:center;justify-items:center;gap:4px;text-align:center}
+.mem button.up{background:var(--snow);color:var(--ink)}
+.mem button svg{width:46px;height:46px}
+.map{padding:0;overflow:hidden}
+.map svg{display:block;width:100%}
+.map text{font:700 16px "Golos Text",sans-serif;fill:var(--ink)}
+.city{cursor:pointer;outline:0}
+.city:focus-visible .dot{stroke:var(--ink)}
+.note{background:var(--deep);border-radius:14px;padding:10px 14px}.note:empty{display:none}
+#sl{transition:transform .8s ease-in-out}
+.race{padding:12px 14px;display:grid;gap:4px}
+.lane{position:relative;height:50px;border-bottom:3px solid #e2b6ae;margin-right:52px}
+.lane svg{position:absolute;bottom:0;width:52px;height:46px;left:0}
+.big{font:400 30px/1.1 "Yeseva One",Georgia,serif}
+.st{font-size:46px;line-height:1;color:#eaa800;letter-spacing:4px}
+.st s{color:#e5c5bf;text-decoration:none}
+.miss{padding-left:20px;margin:8px 0 0;display:grid;gap:8px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+</style>
+<section id="play" hidden>
+ <div class="bar"><button id="back">До ялинки</button><h2 id="ttl"></h2><output id="cnt"></output></div>
+ <div id="box" aria-live="polite" style="display:grid;gap:14px"></div>
+</section>
+<style>
+/* Планшет */
+@media(min-width:700px){
+ main{max-width:720px;padding:28px 28px 48px}
+ #lead{font-size:18px}
+ #tree{max-width:620px;margin-inline:auto}
+ .toy span{font-size:15px}
+ .bar h2{font-size:30px}
+ .ask{font-size:21px}
+ .card{padding:24px}.card.map{padding:0}.card.race{padding:12px 24px}
+ .who{grid-template-columns:170px minmax(0,1fr);gap:24px}.clues{font-size:18px}
+ .time .opts,.who-g .opts{grid-template-columns:1fr 1fr}
+ .mem{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+ .mem button{height:136px;font-size:15px}.mem button svg{width:58px;height:58px}
+ .opts button{padding:14px 18px}
+ .opts button:not(:disabled):hover{background:#fff1d0}
+ .btn:hover{filter:brightness(1.05)}
+}
+/* Ноутбук, а також телефон і планшет горизонтально */
+@media(min-width:700px) and (orientation:landscape){
+ main{max-width:1160px}
+ #bg{bottom:auto;height:calc(78vh + 31vw)}.chap{display:none}
+ #home{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:1fr auto auto auto auto 1fr;column-gap:48px;row-gap:18px;min-height:calc(100vh - 76px)}
+ #home .top{grid-area:2/1;flex-direction:column-reverse}
+ #home .top h1{font-size:clamp(38px,5vw,64px)}
+ #lead{grid-area:3/1}#mus{grid-area:4/1;justify-self:start}#sum{grid-area:5/1}
+ #tree{grid-area:1/2/7/3;align-self:center;width:clamp(350px,min(76vh,48vw),660px);max-width:none;margin:8px 0 0}
+ #play{max-width:940px;margin:auto}
+ #box.map-g{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);align-items:start}
+ .map-g .map{grid-area:1/2/3/3}
+ .mem{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .race-g .opts{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(min-width:700px) and (orientation:landscape) and (max-height:560px){
+ main{padding-top:14px}
+ #bg{height:calc(90vh + 31vw)}
+ #home{row-gap:10px;column-gap:28px;grid-template-rows:auto auto auto auto 1fr}
+ #home .top{grid-area:1/1}#home .top h1{font-size:34px}#lead{grid-area:2/1;font-size:16px}#mus{grid-area:3/1}#sum{grid-area:4/1}#tree{grid-area:1/2/6/3;margin-top:4px}
+}
+@media(max-width:359px){.mem button{font-size:12px;padding:3px}.toy{width:104px}.toy b{width:54px;height:54px}.bar h2{font-size:19px}.gar i::before{width:18px;height:25px}}
+</style>
+</main>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+
+// ---------- Матеріал теми ----------
+const DATES=[
+ [1160,'Збудовано Успенський собор у Володимирі'],
+ [1199,'Роман Мстиславович об’єднав Галицьке й Волинське князівства'],
+ [1223,'Битва біля річки Калка'],
+ [1238,'Початок правління Данила Романовича в Галицько-Волинській державі'],
+ [1240,'Монголи захопили Київ'],
+ [1245,'Битва біля міста Ярослав'],
+ [1253,'Коронування Данила Романовича'],
+ [1303,'Утворення Галицької митрополії']];
+const PPL=[
+ {n:'Роман Мстиславович',c:['Літописець назвав мене «самодержцем усієї Русі».','Я загинув 1205 року в поході, біля Завихоста.','1199 року я об’єднав Галицьке та Волинське князівства.'],h:'#6b3a1e',r:'#1d5f8a',cap:1},
+ {n:'Данило Романович',c:['Мій брат Василько все життя був моїм спільником.','Я заснував Холм і зробив його своєю столицею.','1253 року мене коронували в Дорогичині.'],h:'#8a5a2b',r:'#a3193c',cr:1},
+ {n:'Лев Данилович',c:['Моя дружина Констанція – донька угорського короля Бели IV.','Я приєднав Люблін і частину Закарпаття з Мукачевом.','Батько назвав на мою честь місто, яке стало моєю столицею.'],h:'#c98a2e',r:'#0f6248',cap:1},
+ {n:'Юрій І Львович',c:['На моїй печатці – титул «король Русі».','За мого правління, 1303 року, постала Галицька митрополія.','Я син Лева й онук короля Данила.'],h:'#a9a29c',r:'#7b2c6f',cr:1},
+ {n:'Юрій ІІ Болеслав',c:['Мій батько – мазовецький князь Тройден.','1339 року я надав Сяноку магдебурзьке право.','Я останній правитель держави: 1340 року мене отруїли бояри.'],h:'#d9b25f',r:'#c4572a',cap:1}];
+const MYTH=[
+ ['Ярлик – це ханська грамота, що підтверджувала право князя на владу.',1,'Ярлик – грамота золотоординського хана на князювання.'],
+ ['Баскак – це воїн особистої охорони руського князя.',0,'Баскак – представник хана: наглядав за князями та збором данини.'],
+ ['На Калці 1223 року руські князі та половці розгромили монголів.',0,'Русько-половецьке військо зазнало поразки: князі діяли неузгоджено.'],
+ ['Данило прийняв корону, сподіваючись на допомогу Заходу проти Орди.',1,'Папа Інокентій IV обіцяв хрестовий похід проти монголів, але він не відбувся.'],
+ ['Після поїздки до Батия Данило став цілком незалежним від Орди.',0,'Данило зберіг владу над своїми землями, але визнав залежність від хана.'],
+ ['Перемога біля Ярослава 1245 року завершила боротьбу Данила за відновлення держави.',1,'Данило переміг Ростислава Михайловича та його угорських і польських союзників.'],
+ ['Монголи всюди усунули князів і правили руськими землями самі.',0,'Князі зберегли владу, але мали діставати ярлики, платити данину та надавати військо.'],
+ ['Галицькі бояри були настільки сильні, що втручалися у князівську владу.',1,'Боротьба князів із боярською опозицією – особливість політичного життя держави.'],
+ ['Юрій ІІ Болеслав був рідним сином короля Данила.',0,'Він походив із мазовецьких П’ястів, а з династією Романовичів був споріднений через матір.'],
+ ['Лев Данилович зробив столицею Київ.',0,'Столицею за Лева традиційно вважають Львів.'],
+ ['За Лева Даниловича держава приєднала Люблін і частину Закарпаття.',1,'Лев розширив володіння, спираючись і на підтримку Орди.'],
+ ['Золотоординське панування гальмувало розвиток міст і ремесла.',1,'Руйнування міст, данина й полон майстрів послабили господарство.']];
+const chol=(x,d)=>`<svg viewBox="0 0 46 46" aria-hidden="true">${d}</svg>${x}`;
+const icon=(a,b)=>`<rect x="8" y="2" width="30" height="42" rx="2" fill="#7a4a1e"/><rect x="11" y="5" width="24" height="36" fill="${a}"/><circle cx="22" cy="17" r="8.500" fill="#ffd86b"/><path d="M12 41c0-15 3-29 10-29s11 14 12 29z" fill="${b}"/><circle cx="22" cy="18" r="4" fill="#e9b98c"/><circle cx="29" cy="28" r="5" fill="#ffd86b"/><circle cx="29" cy="28" r="2.600" fill="#e9b98c"/>`;
+const PAIRS=[
+ [chol('Успенський собор','<path d="M4 44V20h38v24z" fill="#f0e3d2"/><path d="M17 20v-7h12v7z" fill="#f0e3d2"/><path d="M16 13q7-12 14 0z" fill="#0f6248"/><path d="M9 44V28q3-5 6 0v16zM20 44V28q3-5 6 0v16zM31 44V28q3-5 6 0v16z" fill="#b98a6a"/>'),'Володимир, 1160 р.','Успенський собор у Володимирі – 1160 р.'],
+ [chol('Церква св. Пантелеймона','<path d="M7 44V24l16-7 16 7v20z" fill="#e4d6bd"/><path d="M18 19v-6h10v6z" fill="#d1bd9b"/><path d="M16 13l7-9 7 9z" fill="#6b3a1e"/><path d="M18 44V32q5-8 10 0v12z" fill="#6b3a1e"/>'),'поблизу Галича, кінець XII ст.','Церква святого Пантелеймона поблизу Галича – кінець XII ст.'],
+ [chol('Холмська ікона Богородиці',icon('#d8b45a','#27507d')),'XII ст., нині в Луцьку','Холмська ікона Богородиці – XII ст., зберігається в Музеї волинської ікони в Луцьку.'],
+ [chol('Дорогобузька ікона Богородиці',icon('#c9803a','#7a1433')),'остання третина XIII ст.','Дорогобузька ікона Богородиці – остання третина XIII ст.'],
+ ['Ярлик','ханська грамота на владу','Ярлик – ханська грамота на князювання.'],
+ ['Баскак','ханський намісник, збирач данини','Баскак – представник хана, що наглядав за збором данини.']];
+const CITY={
+ dor:['Дорогичин',36,26,'start',12,5],hol:['Холм',70,108,'end',-12,3],vol:['Володимир',106,127,'start',12,6],yar:['Ярослав',37,181,'middle',0,25],
+ lviv:['Львів',94,192,'start',12,5],hal:['Галич',123,239,'start',12,5],kyiv:['Київ',366,153,'end',-13,5],kal:['р. Калка →',372,290,'end',-13,5]};
+const TRIP=[
+ ['Батько назвав це місто на честь сина. Воно стало столицею Лева Даниловича.','lviv','Львів уперше згадано в літописі під 1256 роком.'],
+ ['1240 року місто захопив Батий. Обороною керував воєвода Дмитро.','kyiv','Після Києва монголи 1241 року рушили на Галицько-Волинські землі (стрілки на карті).'],
+ ['Тут 1253 року Данило отримав королівську корону.','dor','Корону Данилові передав посланець папи Інокентія IV.'],
+ ['Біля цього міста 1245 року Данило розбив Ростислава та його союзників.','yar','Перемога завершила майже сорокарічну боротьбу за відновлення держави.'],
+ ['Це місто заснував Данило й переніс сюди столицю.','hol','У Холмі короля Данила й поховали 1264 року.'],
+ ['Поблизу цього міста стоїть церква святого Пантелеймона.','hal','Церкву датують кінцем XII ст.'],
+ ['Тут княжив Роман Мстиславович до об’єднання князівств. Тут стоїть Успенський собор 1160 року.','vol','Роман був волинським князем і 1199 року здобув Галич.'],
+ ['Тут 1223 року русько-половецьке військо вперше зіткнулося з монголами.','kal','Калка – річка у Приазов’ї, далеко на південний схід від Києва.']];
+const Q=[
+ ['Коли утворилася Галицько-Волинська держава?','1199 р.','1223 р.','1238 р.'],
+ ['Коли відбулася битва біля річки Калка?','1223 р.','1240 р.','1199 р.'],
+ ['Коли монголи захопили Київ?','1240 р.','1223 р.','1253 р.'],
+ ['Коли коронували Данила Романовича?','1253 р.','1245 р.','1264 р.'],
+ ['Роки правління Данила Романовича:','1238–1264','1199–1205','1223–1253'],
+ ['Коли відбулася битва біля Ярослава?','1245 р.','1240 р.','1253 р.'],
+ ['Хто надіслав Данилові корону?','Папа Інокентій IV','Хан Батий','Король Бела IV'],
+ ['Де коронували Данила?','У Дорогичині','У Києві','У Галичі'],
+ ['Хто керував обороною Києва 1240 року?','Воєвода Дмитро','Василько Романович','Лев Данилович'],
+ ['Хто очолював монголів у поході на Київ?','Батий','Чингісхан','Мамай'],
+ ['Як називали ханську грамоту на князювання?','Ярлик','Баскак','Грамота-устав'],
+ ['Хто такий баскак?','Представник хана','Галицький боярин','Папський посол'],
+ ['Поблизу якого міста церква святого Пантелеймона?','Галич','Володимир','Холм'],
+ ['За кого утворено Галицьку митрополію?','Юрія І Львовича','Романа Мстиславовича','Юрія ІІ Болеслава'],
+ ['Хто був останнім правителем Королівства Руського з цього списку?','Юрій ІІ Болеслав','Лев Данилович','Юрій І Львович'],
+ ['Хто був батьком Данила?','Роман Мстиславович','Лев Данилович','Ярослав Осмомисл'],
+ ['Що ще сталося 1245 року, крім битви біля Ярослава?','Поїздка Данила в Золоту Орду','Коронування Данила','Битва на Калці'],
+ ['До якого часу належить Дорогобузька ікона Богородиці?','Остання третина XIII ст.','Середина XI ст.','Кінець XV ст.'],
+ ['Коли збудовано Успенський собор у Володимирі?','1160 р.','1240 р.','1303 р.']];
+
+const G={
+ time:{n:'Гірлянда часу',x:50,y:27,i:'<circle cx="16" cy="16" r="12"/><path d="M16 9v7l5 3"/>',f:time},
+ who:{n:'Хто це?',x:31,y:47,i:'<path d="M5 24V9l6 6 5-9 5 9 6-6v15z"/>',f:who},
+ map:{n:'Політ саньми',x:69,y:47,i:'<path d="M16 28s9-9 9-15a9 9 0 0 0-18 0c0 6 9 15 9 15z"/><circle cx="16" cy="13" r="3"/>',f:map},
+ myth:{n:'Правда чи міф',x:17,y:74,i:'<path d="M4 17l6 6L20 9M22 17l6 6m0-6l-6 6"/>',f:myth},
+ mem:{n:'Подарунки',x:50,y:74,i:'<path d="M5 13h22v14H5zM16 13v14M5 19h22M16 13c-9 0-8-9-3-8 3 1 3 8 3 8zm0 0c9 0 8-9 3-8-3 1-3 8-3 8z"/>',f:mem},
+ race:{n:'Втеча від баскака',x:83,y:74,i:'<path d="M18 3L7 18h8l-2 11 12-16h-8z"/>',f:race}};
+const ids=Object.keys(G);
+
+// ---------- Стан ----------
+let best={},tok=0,snd=true,cur=null,ac;
+try{best=JSON.parse(localStorage.getItem('danylo-tree'))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem('danylo-tree',JSON.stringify(best))}catch(e){}};
+const later=(f,ms)=>{const t=tok;setTimeout(()=>t===tok&&f(),ms)};
+function ding(...ns){if(!snd)return;try{ac=ac||new(window.AudioContext||webkitAudioContext)();ac.resume();ns.forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.11;o.frequency.value=f;o.type='triangle';g.gain.setValueAtTime(.16,t);g.gain.exponentialRampToValueAtTime(.001,t+.5);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.5)})}catch(e){}}
+// «Щедрик» Миколи Леонтовича (1916), спрощене аранжування для дзвіночків
+let song=null;
+const songBtn=()=>{$('mus').textContent=song?'Зупинити «Щедрик»':'Увімкнути «Щедрик»'};
+function stopSong(){if(!song)return;const g=song.g;clearTimeout(song.t);song=null;try{g.gain.cancelScheduledValues(0);g.gain.setTargetAtTime(0,ac.currentTime,.08);setTimeout(()=>g.disconnect(),600)}catch(e){}songBtn()}
+function playSong(){
+ stopSong();if(!snd)return;
+ try{ac=ac||new(window.AudioContext||webkitAudioContext)();ac.resume();
+  const q=.36,g=ac.createGain(),t0=ac.currentTime+.7;g.gain.value=.8;g.connect(ac.destination);
+  const note=(m,t,len,v)=>{for(const[k,a,d]of[[1,1,1],[3,.22,.4]]){const o=ac.createOscillator(),e=ac.createGain();o.type='sine';o.frequency.value=440*2**((m-69)/12)*k;e.gain.setValueAtTime(0,t);e.gain.linearRampToValueAtTime(v*a,t+.012);e.gain.exponentialRampToValueAtTime(.0005,t+len*d);o.connect(e).connect(g);o.start(t);o.stop(t+len*d+.02)}};
+  const mot=(a,b,v)=>[[a[0],0],[a[1],1],[a[0],1.5],[a[2],2]].forEach(([m,p])=>note(m,t0+(b*3+p)*q,.9,v));
+  const A=[70,69,67],B=[74,72,70],up=x=>x.map(n=>n+12),low=[55,53,51,50],low2=[51,50,48,50];
+  for(let b=0;b<27;b++){
+   mot(A,b,b<4||b>23?.13:.17);
+   if(b>=12&&b<20)mot(B,b,.11);
+   if(b>=16&&b<20)mot(up(A),b,.06);
+   if(b>=4&&b<24){const n=b<16?low[b%4]:b<20?low2[b%4]:55;note(n,t0+b*3*q,1.5,.16);if(b>=8)note(b<20?n+12:62,t0+b*3*q,1.3,.06)}
+  }
+  [55,62,67,70,79].forEach((n,i)=>note(n,t0+(81+i*.25)*q,3,.12));
+  song={g,t:setTimeout(()=>{stopSong()},(84*q+3.5)*1000)};
+ }catch(e){song=null}songBtn();
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stopSong()});
+const good=()=>ding(1047,1568),bad=()=>ding(220,175);
+
+function home(){
+ tok++;cur=null;$('home').hidden=false;$('play').hidden=true;scrollTo(0,0);
+ const done=ids.filter(i=>best[i]),sum=ids.reduce((s,i)=>s+(best[i]||0),0),all=done.length===6;
+ $('toys').innerHTML=ids.map(i=>`<button class="toy ${best[i]?'on':''}" data-g="${i}" style="left:${G[i].x}%;top:${G[i].y}%"><b><svg viewBox="0 0 32 32" aria-hidden="true">${G[i].i}</svg></b><span>${G[i].n}${best[i]?`<small aria-label="Зірок: ${best[i]} з 3">${'★'.repeat(best[i])}${'☆'.repeat(3-best[i])}</small>`:''}</span></button>`).join('');
+ $('mus').hidden=!all;
+ $('star').setAttribute('fill',all?'#ffc93c':'#b98a92');
+ $('lead').textContent=all?'Ялинка сяє! Король Данило вітає тебе: з Новим роком і високих балів!':'Баскак погасив усі іграшки. Пройди шість ігор про Королівство Руське й засвіти ялинку до Нового року!';
+ $('sumt').innerHTML=all?(sum===18?'<b>18 із 18 зірок.</b> Тобі час коронуватися!':`<b>${sum} із 18 зірок.</b> Збери всі – перепройди слабші теми.`):`<b>Засвічено ${done.length} із 6.</b> Торкнися іграшки, щоб почати гру.`;
+ $('next').textContent=all?'Ще раз':done.length?'Далі':'Грати';
+}
+function open(id){stopSong();tok++;cur=id;$('home').hidden=true;$('play').hidden=false;$('ttl').textContent=G[id].n;$('cnt').textContent='';$('box').className=id==='time'?id:id+'-g';scrollTo(0,0);G[id].f()}
+function end(st,txt,miss=[]){
+ const id=cur;tok++;$('box').className='';best[id]=Math.max(best[id]||0,st);if(!best[id])delete best[id];save();
+ const all=ids.every(i=>best[i]);st?(all?playSong():ding(784,988,1175,1568)):bad();if(st&&all&&!snd)stopSong();$('cnt').textContent='';
+ const nx=ids.find(i=>!best[i]);miss=[...new Set(miss)];
+ $('box').innerHTML=`<div class="card"><div class="st" role="img" aria-label="Зірок: ${st} з 3">${'★'.repeat(st)}<s>${'★'.repeat(3-st)}</s></div><p class="big" style="margin:10px 0 6px">${st?all?'Уся ялинка сяє!':'Іграшка засвітилася!':'Баскак наздогнав!'}</p><p>${txt}</p>${miss.length?`<div class="fact"><b>Повтори перед сном:</b><ul class="miss">${miss.map(m=>`<li>${m}</li>`).join('')}</ul></div>`:''}<div class="row"><button class="btn" data-act="${nx&&st?nx:'home'}">${nx&&st?'Далі: '+G[nx].n:'До ялинки'}</button><button class="btn alt" data-act="${id}">Ще раз</button></div></div>`;
+ scrollTo(0,0);
+}
+const rate=m=>m<2?3:m<4?2:1;
+const errs=m=>m?`Помилок: ${m}.`:'Жодної помилки – бездоганно!';
+
+// ---------- 1. Хронологія ----------
+function time(){
+ let k=0,m=0;const miss=[];
+ $('box').innerHTML=`<div class="gar">${DATES.map(()=>'<i>?</i>').join('')}</div><p class="ask">Засвічуй ліхтарики від найдавнішої події до найпізнішої. Яка перша?</p><div class="opts">${shuf(DATES).map(d=>`<button data-y="${d[0]}">${d[1]}</button>`).join('')}</div>`;
+ $('cnt').textContent='0/8';
+ const g=$('box').querySelectorAll('.gar i'),ask=$('box').querySelector('.ask');
+ $('box').querySelector('.opts').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  const d=DATES[k];
+  if(+b.dataset.y===d[0]){good();g[k].textContent=d[0];g[k].className='lit';b.remove();k++;$('cnt').textContent=k+'/8';ask.textContent=`Так, ${d[0]} рік! А що було далі?`;
+   if(k===8){ask.textContent='Гірлянда сяє!';later(()=>end(rate(m),errs(m),miss),900)}}
+  else{m++;bad();b.classList.remove('no');void b.offsetWidth;b.classList.add('no');miss.push(`${d[0]} р. – ${d[1]}`);ask.textContent='Ні, була ще раніша подія. Спробуй іншу.';later(()=>b.classList.remove('no'),700)}
+ };
+}
+// ---------- 2. Постаті ----------
+const face=(p,hid)=>`<svg viewBox="0 0 112 132" aria-hidden="true"><rect width="112" height="132" fill="${hid?'#5d0b24':'#f3cfc9'}"/>${hid?'':''}
+<g ${hid?'style="filter:brightness(0) invert(.12)"':''}><path d="M8 132q4-40 48-40t48 40z" fill="${p.r}"/><path d="M42 92h28l-6 40H48z" fill="#ffc93c"/><path d="M30 60q-4 50 26 52 30-2 26-52z" fill="${p.h}"/><ellipse cx="56" cy="62" rx="22" ry="26" fill="#f0c39c"/><path d="M34 70q22 10 44 0-2 34-22 36-20-2-22-36z" fill="${p.h}"/><path d="M48 80q8 5 16 0" stroke="#7a1f2b" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="48" cy="60" r="2.800" fill="#2b1410"/><circle cx="64" cy="60" r="2.800" fill="#2b1410"/>
+${p.cr?'<path d="M30 44V16l13 13 13-19 13 19 13-13v28z" fill="#ffc93c"/><circle cx="56" cy="35" r="4" fill="#b41f43"/>':`<path d="M32 40q2-28 24-30 22 2 24 30z" fill="${p.r}"/><rect x="28" y="36" width="56" height="12" rx="6" fill="#5b2a1c"/>`}</g>${hid?'<text x="56" y="80" font-size="46" text-anchor="middle" fill="#ffc93c" font-family="Yeseva One,serif">?</text>':''}</svg>`;
+function who(){
+ const L=shuf(PPL);let k=0,m=0;const miss=[];
+ const show=()=>{const p=L[k];let c=1,done=false;$('cnt').textContent=`${k+1}/5`;
+  const clue=()=>p.c.slice(0,c).map(x=>`<li>${x}</li>`).join('');
+  $('box').innerHTML=`<div class="card"><div class="who"><div id="fc">${face(p,1)}</div><ul class="clues">${clue()}</ul></div></div><div class="opts">${shuf(PPL).map(x=>`<button>${x.n}</button>`).join('')}</div><button class="btn alt" id="more">Ще одна підказка</button>`;
+  const more=$('more'),add=()=>{if(c<3)c++;$('box').querySelector('.clues').innerHTML=clue();more.hidden=c>2};
+  more.onclick=()=>{if(done){k++;k<5?show():end(rate(m),errs(m),miss)}else add()};
+  $('box').querySelector('.opts').onclick=e=>{const b=e.target.closest('button');if(!b||done)return;
+   if(b.textContent===p.n){done=true;good();b.classList.add('ok');c=3;add();$('fc').innerHTML=face(p,0);$('box').querySelectorAll('.opts button').forEach(x=>{x.disabled=true;if(x!==b)x.hidden=true});more.hidden=false;more.className='btn';more.textContent=k<4?'Наступний гість':'Завершити'}
+   else{m++;bad();b.classList.add('no');b.disabled=true;miss.push(`${p.n}: ${p.c[2]}`);add()}};
+ };show();
+}
+// ---------- 3. Карта ----------
+const SLEIGH='<path d="M4 26h36q8 0 8-8M10 26v-5m24 5v-5" fill="none" stroke="#5b2a1c" stroke-width="3" stroke-linecap="round"/><path d="M4 6q2 15 10 15h24l4-11H22q-6 0-8-4z" fill="#b41f43"/><circle cx="29" cy="3" r="5" fill="#f0c39c"/><path d="M24 1l1-8 4 4 4-4 1 8z" fill="#ffc93c"/><path d="M22 10q7-5 14 0z" fill="#0f6248"/>';
+function map(){
+ const L=shuf(TRIP);let k=0,m=0,done=false,first=true;const miss=[];
+ $('box').innerHTML=`<div class="card"><p class="ask" id="q"></p><div class="fact" id="ft" hidden></div></div><div class="card map"><svg viewBox="0 0 400 325"><rect width="400" height="325" fill="#f9e6df"/>
+ <path d="M8 208Q0 90 21 52 30 5 50 6 90 20 113 52 160 45 197 58 240 90 239 143 240 200 218 247 215 285 189 292 150 305 126 299 80 290 50 260 15 240 8 208z" fill="#ffd97a"/>
+ <g fill="none" stroke="#5e9db8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M59 221Q90 235 122 239 145 255 164 266 185 280 202 279 235 285 252 283 280 300 294 325"/><path d="M370 0Q360 60 367 98 372 130 366 153 375 180 400 196"/><path d="M92 176Q90 150 97 130 70 110 76 91 82 60 76 46 50 25 4 20"/></g>
+ <g id="ar" hidden fill="none" stroke="#b3122f" stroke-width="4" stroke-dasharray="9 6"><path d="M345 140Q240 90 128 121M345 170Q250 235 142 236"/><path d="M140 112l-13 9 15 6M154 228l-14 8 14 8" stroke-dasharray="none"/></g>
+ ${Object.entries(CITY).map(([i,c])=>`<g class="city" data-c="${i}" tabindex="0" role="button" aria-label="${c[0].replace(' →','')}"><circle cx="${c[1]}" cy="${c[2]}" r="17" fill="transparent"/><circle class="dot" cx="${c[1]}" cy="${c[2]}" r="7" fill="#8c1537" stroke="#fff" stroke-width="3"/><text x="${c[1]+c[4]}" y="${c[2]+c[5]}" text-anchor="${c[3]}">${c[0]}</text></g>`).join('')}
+ <g id="sl" style="transform:translate(255px,60px);pointer-events:none">${SLEIGH}</g></svg></div><p class="note">Жовтим показано приблизні землі королівства за Данила. Калка – за краєм карти.</p>`;
+ const show=()=>{done=false;first=true;$('cnt').textContent=`${k+1}/8`;$('q').textContent=L[k][0];$('ft').hidden=true;$('box').querySelectorAll('.dot').forEach(d=>d.setAttribute('fill','#8c1537'))};
+ const pick=i=>{if(done)return;const q=L[k],c=CITY[i],dot=$('box').querySelector(`[data-c=${i}] .dot`);
+  $('sl').style.transform=`translate(${Math.min(c[1]-24,345)}px,${c[2]-36}px)`;
+  if(i===q[1]){done=true;good();dot.setAttribute('fill','#12a36b');if(i==='kyiv')$('ar').removeAttribute('hidden');$('ft').hidden=false;$('ft').innerHTML=`<b>Приземлилися!</b><p>${q[2]}</p><button class="btn" style="margin-top:12px">${k<7?'Летимо далі':'Завершити'}</button>`;$('ft').querySelector('button').onclick=()=>{k++;k<8?show():end(rate(m),errs(m),miss)}}
+  else{bad();dot.setAttribute('fill','#777');if(first)m++;first=false;miss.push(`${CITY[q[1]][0].replace(' →','')}: ${q[0]}`);$('ft').hidden=false;$('ft').textContent=`${c[0].replace(' →','')} – не те місце. Спробуй ще.`}};
+ const sv=$('box').querySelector('svg');
+ sv.onclick=e=>{const r=sv.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*400,y=(e.clientY-r.top)/r.height*325;const t=e.target.closest('.city');
+  if(t&&e.target.tagName==='text')return pick(t.dataset.c);
+  const n=Object.entries(CITY).map(([i,c])=>[Math.hypot(c[1]-x,c[2]-y),i]).sort((a,b)=>a[0]-b[0])[0];if(n[0]<34)pick(n[1])};
+ sv.onkeydown=e=>{const t=e.target.closest('.city');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(t.dataset.c)}};
+ show();
+}
+// ---------- 4. Правда чи міф ----------
+function myth(){
+ const L=shuf(MYTH).slice(0,8);let k=0,m=0;const miss=[];
+ const show=()=>{const q=L[k];let done=false;$('cnt').textContent=`${k+1}/8`;
+  $('box').innerHTML=`<p>Сніговик розповідає про Королівство Руське, але часом вигадує.</p><div class="card"><div style="display:flex;gap:14px;align-items:center"><svg viewBox="0 0 70 100" width="76" style="flex:none" aria-hidden="true"><circle cx="35" cy="74" r="24" fill="#fff" stroke="#e2b6ae" stroke-width="2"/><circle cx="35" cy="38" r="17" fill="#fff" stroke="#e2b6ae" stroke-width="2"/><path d="M20 24V8l8 7 7-11 7 11 8-7v16z" fill="#ffc93c"/><circle cx="29" cy="36" r="2.500"/><circle cx="41" cy="36" r="2.500"/><path d="M35 40l15 4-15 3z" fill="#f07a24"/><path d="M20 53q15 8 30 0v7q-15 7-30 0z" fill="#b41f43"/><circle cx="35" cy="72" r="2.500"/><circle cx="35" cy="82" r="2.500"/></svg><p class="ask">${q[0]}</p></div><div class="fact" hidden></div></div><div class="opts two"><button data-v="1" style="text-align:center">Правда</button><button data-v="0" style="text-align:center">Міф</button></div>`;
+  $('box').querySelector('.opts').onclick=e=>{const b=e.target.closest('button');if(!b||done)return;done=true;const r=+b.dataset.v===q[1];r?good():bad();b.classList.add(r?'ok':'no');if(!r){m++;miss.push(q[2])}
+   const f=$('box').querySelector('.fact');f.hidden=false;f.innerHTML=`<b>${r?'Правильно!':'Ні, це '+(q[1]?'правда':'міф')+'.'}</b><p>${q[2]}</p><button class="btn" style="margin-top:12px">${k<7?'Далі':'Завершити'}</button>`;
+   f.querySelector('button').onclick=()=>{k++;k<8?show():end(rate(m),errs(m),miss)}};
+ };show();
+}
+// ---------- 5. Пари ----------
+function mem(){
+ const C=shuf(PAIRS.flatMap((p,i)=>[[i,p[0]],[i,p[1]]]));let up=[],n=0,mv=0,lock=false;
+ $('box').innerHTML=`<p class="ask">Відкривай подарунки по два й знаходь пари: пам’ятка – її час, термін – значення.</p><p id="mf" class="note">Відкрито пар: 0</p><div class="mem">${C.map((c,i)=>`<button data-i="${i}" aria-label="Подарунок ${i+1}"></button>`).join('')}</div>`;
+ $('cnt').textContent='0/6';
+ $('box').querySelector('.mem').onclick=e=>{const b=e.target.closest('button');if(!b||lock||b.classList.contains('up'))return;
+  b.classList.add('up');b.removeAttribute('aria-label');b.innerHTML=C[b.dataset.i][1];up.push(b);if(up.length<2)return ding(880);
+  mv++;const[x,y]=up,i=C[x.dataset.i][0];up=[];
+  if(i===C[y.dataset.i][0]){n++;good();x.classList.add('ok');y.classList.add('ok');$('cnt').textContent=n+'/6';$('mf').textContent=PAIRS[i][2];
+   if(n===6)later(()=>end(mv<=12?3:mv<=17?2:1,`Усі пари знайдено за ${mv} ходів. Три зірки – до 12 ходів.`,[]),1800)}
+  else{lock=true;later(()=>{for(const z of[x,y]){z.classList.remove('up');z.innerHTML='';z.setAttribute('aria-label','Подарунок '+(+z.dataset.i+1))}lock=false},1300)}};
+}
+// ---------- 6. Перегони ----------
+function race(){
+ $('box').innerHTML=`<div class="card"><svg viewBox="-4 -10 60 42" width="130" aria-hidden="true">${SLEIGH}</svg><p class="big" style="margin:8px 0">Баскак женеться за саньми!</p><p>10 правильних відповідей – і ти в Холмі. Час іде, а кожна помилка підганяє баскака. Поки читаєш правильну відповідь, він чекає.</p><div class="row"><button class="btn" id="go">Рушаймо</button></div></div>`;
+ $('go').onclick=()=>{
+  let L=shuf(Q),k=0,ok=0,m=0,b=0,stop=false,last=0;const miss=[],T=110,my=tok;
+  $('box').innerHTML=`<div class="card race"><div class="lane"><svg id="me" viewBox="-4 -10 60 42" aria-label="Сани">${SLEIGH}</svg></div><div class="lane"><svg id="bk" viewBox="0 0 60 50" aria-label="Баскак"><path d="M8 30q0-8 10-8h20l8-12 8 6-2 5-6 0-4 14H12z" fill="#5b2a1c"/><path d="M14 34l-4 14M20 34l2 14M38 34l-2 14M43 32l6 13" stroke="#5b2a1c" stroke-width="4" stroke-linecap="round"/><path d="M20 26l3-14h11l2 14z" fill="#27507d"/><circle cx="29" cy="8" r="5" fill="#e0ac7c"/><path d="M22 6q7-12 14 0z" fill="#7a4a1e"/></svg></div></div><div class="card"><p class="ask" id="q"></p></div><div class="opts" id="o"></div>`;
+  const draw=()=>{$('me').style.left=ok*10+'%';$('bk').style.left=Math.min(b,1)*100+'%'};
+  const show=()=>{if(k>=L.length){L=shuf(Q);k=0}const q=L[k];stop=false;$('cnt').textContent=ok+'/10';$('q').textContent=q[0];$('o').innerHTML=shuf(q.slice(1)).map(a=>`<button>${a}</button>`).join('')};
+  $('o').onclick=e=>{const x=e.target.closest('button');if(!x||stop)return;stop=true;const q=L[k++],r=x.textContent===q[1];x.classList.add(r?'ok':'no');
+   if(r){ok++;good()}else{m++;b+=.07;bad();miss.push(`${q[0]} <b>${q[1]}</b>`);[...$('o').children].find(y=>y.textContent===q[1]).classList.add('ok')}
+   $('cnt').textContent=ok+'/10';draw();
+   later(()=>ok>9?end(rate(m),'Ти дістався Холма раніше за баскака! '+errs(m),miss):b>=1?lose():show(),r?550:2300)};
+  const lose=()=>end(0,`Правильних відповідей: ${ok} із 10. Перепочинь, погрій руки й спробуй знову.`,miss);
+  const tick=t=>{if(my!==tok)return;if(!stop){b+=Math.min((t-(last||t))/1000,.1)/T;draw();if(b>=1){stop=true;return lose()}}last=t;requestAnimationFrame(tick)};
+  show();draw();requestAnimationFrame(tick);
+ };
+}
+
+// ---------- Запуск ----------
+$('flakes').innerHTML=Array.from({length:26},()=>{const s=3+Math.random()*6;return`<i style="left:${Math.random()*100}%;width:${s}px;height:${s}px;opacity:${.4+Math.random()*.5};animation-duration:${8+Math.random()*10}s;animation-delay:-${Math.random()*18}s"></i>`}).join('');
+$('toys').onclick=e=>{const b=e.target.closest('[data-g]');if(b)open(b.dataset.g)};
+$('next').onclick=()=>open(ids.find(i=>!best[i])||ids.reduce((a,i)=>best[i]<best[a]?i:a));
+$('back').onclick=home;
+$('snd').onclick=()=>{snd=!snd;$('snd').textContent='Звук: '+(snd?'так':'ні');$('snd').setAttribute('aria-pressed',snd);snd?good():stopSong()};
+$('mus').onclick=()=>{if(song)return stopSong();if(!snd)$('snd').click();playSong()};
+$('box').addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(b)b.dataset.act==='home'?home():open(b.dataset.act)});
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({best}));
+const start=d=>{if(d?.best)best={...best,...d.best};home()};
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>
